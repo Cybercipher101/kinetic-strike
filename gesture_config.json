@@ -1,0 +1,9 @@
+{
+    "face_region": [245, 87, 107, 136],
+    "face_center": [298, 155],
+    "regions_count": 2,
+    "gesture_regions": [
+        [460, 102, 107, 92],
+        [319, 270, 80, 81]
+    ]
+}
